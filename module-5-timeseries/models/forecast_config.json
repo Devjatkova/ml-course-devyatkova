@@ -1,0 +1,11 @@
+{
+  "freq": "h",
+  "horizon": 168,
+  "lags": [
+    1,
+    24,
+    168
+  ],
+  "strategy": "recursive",
+  "train_size_for_arimax": 5000
+}

@@ -1,0 +1,11 @@
+{
+  "order": [
+    1,
+    1,
+    1
+  ],
+  "seasonal_order": null,
+  "simple_differencing": true,
+  "K_fourier": 3,
+  "period": 24
+}
